@@ -3,5 +3,3 @@
 # .env file
 .env
 env.env
-# Cal.com submodule - managed separately
-calcom/

@@ -1,0 +1,4 @@
+[submodule "calcom"]
+	path = calcom
+	url = https://github.com/Mliviu79/cal.git
+	branch = remove-ee-features
